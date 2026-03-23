@@ -1,0 +1,33 @@
+[
+    {
+      "employee_code": "EMP-0923",
+      "name": "Jannabel Ramos",
+      "position": "Warehouse Coordinator",
+      "department": "Logistics"
+    },
+    {
+      "employee_code": "EMP-1031",
+      "name": "Carlos Méndez",
+      "position": "Forklift Operator",
+      "department": "Operations"
+    },
+    {
+      "employee_code": "EMP-1075",
+      "name": "María López",
+      "position": "Inventory Specialist",
+      "department": "Logistics"
+    },
+    {
+      "employee_code": "EMP-1099",
+      "name": "Luis Ortega",
+      "position": "Quality Control",
+      "department": "Inspection"
+    },
+    {
+      "employee_code": "EMP-1102",
+      "name": "Ana Vargas",
+      "position": "Dispatcher",
+      "department": "Distribution"
+    }
+  ]
+  
